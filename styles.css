@@ -33,3 +33,13 @@
     background-size: cover !important;
     background-position: center !important;
 }
+/* Remove the children photograph completely */
+.hero {
+    background: linear-gradient(
+        120deg,
+        #063b2b,
+        #075b40,
+        #032f23
+    ) !important;
+    background-image: none !important;
+}
