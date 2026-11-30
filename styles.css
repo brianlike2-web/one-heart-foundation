@@ -7,3 +7,29 @@
     height: 60px;
     object-fit: contain;
 }
+
+/* ONE HEART FOUNDATION - CLEAN HEADER AND ABSTRACT HERO */
+
+/* Remove the logo from the navigation */
+.brand,
+.brand-logo {
+    display: none !important;
+}
+
+/* Replace the children's photograph with an abstract background */
+.hero {
+    background:
+        radial-gradient(
+            circle at 80% 30%,
+            rgba(20, 130, 80, 0.45),
+            transparent 40%
+        ),
+        linear-gradient(
+            120deg,
+            #003b29 0%,
+            #006b43 55%,
+            #00432e 100%
+        ) !important;
+    background-size: cover !important;
+    background-position: center !important;
+}
