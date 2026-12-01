@@ -17,29 +17,19 @@
 }
 
 /* Replace the children's photograph with an abstract background */
-.hero {
-    background:
-        radial-gradient(
-            circle at 80% 30%,
-            rgba(20, 130, 80, 0.45),
-            transparent 40%
-        ),
-        linear-gradient(
-            120deg,
-            #003b29 0%,
-            #006b43 55%,
-            #00432e 100%
-        ) !important;
-    background-size: cover !important;
-    background-position: center !important;
-}
-/* Remove the children photograph completely */
+
+/* ONE HEART FOUNDATION - RED, BLACK AND WHITE THEME */
+
 .hero {
     background: linear-gradient(
         120deg,
-        #063b2b,
-        #075b40,
-        #032f23
+        #000000 0%,
+        #7a0c14 55%,
+        #d71920 100%
     ) !important;
+
     background-image: none !important;
+    background-size: cover !important;
+    background-position: center !important;
+    color: #ffffff;
 }
